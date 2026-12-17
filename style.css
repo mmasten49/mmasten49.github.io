@@ -513,3 +513,10 @@ footer{
 footer .wrap{display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap;}
 footer a{color:var(--chalk-dim); text-decoration:none;}
 footer a:hover{color:var(--chalk);}
+
+/* full article list, grouped by topic */
+.read-all{margin-top:28px;}
+.read-all summary{cursor:pointer; font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:var(--wood);}
+.read-all .read-group{font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--chalk-dim); margin:22px 0 10px; font-weight:500;}
+.read-all a{color:#dcdad2; text-decoration:underline; text-decoration-color:var(--line-strong); text-underline-offset:3px;}
+.read-all a:hover{color:var(--accent);}
